@@ -2,5 +2,15 @@
 
 | Probleme | Difficulte | Themes |
 |---|---|---|
+| [0010-Regular-Expression-Matching](problems/0010-Regular-Expression-Matching) | Hard | String Dynamic Programming Recursion |
+| [0068-Text-Justification](problems/0068-Text-Justification) | Hard | Array String Simulation |
+| [0071-Simplify-Path](problems/0071-Simplify-Path) | Medium | Stack String |
+| [0134-Gas-Station](problems/0134-Gas-Station) | Medium | Array Greedy |
+| [0146-LRU-Cache](problems/0146-LRU-Cache) | Medium | Hash Table Linked List Design Doubly-Linked List |
+| [0213-House Robber II](problems/0213-House Robber II) | Medium | Sorting , string  |
+| [0214-Shortest Palindrome](problems/0214-Shortest Palindrome) | Hard | String Rolling Hash String Matching Hash Function Manacher Z Algorithm Knuth–Morris–Pratt Algorithm |
+| [0227-Basic Calculator II](problems/0227-Basic Calculator II) | Medium | Math Stack String  |
 | [0269-alien-dictionary](problems/0269-alien-dictionary) | Hard | Array, String ,Dictionnary  |
-| [0778-Swim](problems/0778-Swim) | in | Rising |
+| [0312-Burst-Balloons](problems/0312-Burst-Balloons) | Hard | Array Dynamic Programming |
+| [0395-Longest Substring with At Least K Repeating Characters](problems/0395-Longest Substring with At Least K Repeating Characters) | Substring | with |
+| [0778-Swim-in-rising-water](problems/0778-Swim-in-rising-water) | Hard |  |
