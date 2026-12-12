@@ -12,5 +12,6 @@
 | [0227-Basic Calculator II](problems/0227-Basic Calculator II) | Medium | Math Stack String  |
 | [0269-alien-dictionary](problems/0269-alien-dictionary) | Hard | Array, String ,Dictionnary  |
 | [0312-Burst-Balloons](problems/0312-Burst-Balloons) | Hard | Array Dynamic Programming |
+| [0315-Count-of-Smaller-Numbers-After-Self](problems/0315-Count-of-Smaller-Numbers-After-Self) | Hard | Array Binary Search Divide and Conquer Binary Indexed Tree Segment Tree Merge Sort Ordered Set Treap |
 | [0395-Longest Substring with At Least K Repeating Characters](problems/0395-Longest Substring with At Least K Repeating Characters) | Substring | with |
 | [0778-Swim-in-rising-water](problems/0778-Swim-in-rising-water) | Hard |  |
