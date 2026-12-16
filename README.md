@@ -20,4 +20,5 @@
 | [0581-Shortest-Unsorted-Continuous-Subarray](problems/0581-Shortest-Unsorted-Continuous-Subarray) | Medium | Senior Array Two Pointers Stack Greedy Sorting Monotonic Stack |
 | [0713-Subarray-Product-Less-Than-K](problems/0713-Subarray-Product-Less-Than-K) | Medium | Principal Array Binary Search Sliding Window Prefix Sum |
 | [0715-Range-Module](problems/0715-Range-Module) | Hard | Principal Design Segment Tree Ordered Set |
+| [0726-Number-Of-Atoms](problems/0726-Number-Of-Atoms) | Hard | Principal Hash Table String Stack Sorting Weekly Contest 58 |
 | [0778-Swim-in-rising-water](problems/0778-Swim-in-rising-water) | Hard |  |
