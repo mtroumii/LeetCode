@@ -18,5 +18,6 @@
 | [0430-Flatten-a-Multilevel-Doubly-Linked-List](problems/0430-Flatten-a-Multilevel-Doubly-Linked-List) | Medium | Linked List Depth-First Search Doubly-Linked List |
 | [0443-String-Compression](problems/0443-String-Compression) | Medium | Senior Two Pointers String |
 | [0581-Shortest-Unsorted-Continuous-Subarray](problems/0581-Shortest-Unsorted-Continuous-Subarray) | Medium | Senior Array Two Pointers Stack Greedy Sorting Monotonic Stack |
+| [0713-Subarray-Product-Less-Than-K](problems/0713-Subarray-Product-Less-Than-K) | Medium | Principal Array Binary Search Sliding Window Prefix Sum |
 | [0715-Range-Module](problems/0715-Range-Module) | Hard | Principal Design Segment Tree Ordered Set |
 | [0778-Swim-in-rising-water](problems/0778-Swim-in-rising-water) | Hard |  |
