@@ -27,3 +27,4 @@
 | [0877-Stone-Game](problems/0877-Stone-Game) | Medium | Staff Array Math Dynamic Programming Minimax Game Theory Zero-Sum Game Weekly Contest 95 |
 | [0878-Nth-Magical-Number](problems/0878-Nth-Magical-Number) | Hard | Principal Math Binary Search Least Common Multiple Inclusion-Exclusion Principle Weekly Contest 95 |
 | [0881-Boats-To-Save-People](problems/0881-Boats-To-Save-People) | Medium | Staff Array Two Pointers Greedy Sorting Timsort Weekly Contest 96 |
+| [0890-Find-And-Replace-Pattern](problems/0890-Find-And-Replace-Pattern) | Medium | Staff Array Hash Table String Weekly Contest 98 |
