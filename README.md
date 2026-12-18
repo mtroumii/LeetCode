@@ -24,4 +24,5 @@
 | [0726-Number-Of-Atoms](problems/0726-Number-Of-Atoms) | Hard | Principal Hash Table String Stack Sorting Weekly Contest 58 |
 | [0778-Swim-in-rising-water](problems/0778-Swim-in-rising-water) | Hard |  |
 | [0780-Reaching-Points](problems/0780-Reaching-Points) | Hard | Principal Math Euclidean Algorithm Greatest Common Divisor Weekly Contest 71 |
+| [0877-Stone-Game](problems/0877-Stone-Game) | Medium | Staff Array Math Dynamic Programming Minimax Game Theory Zero-Sum Game Weekly Contest 95 |
 | [0881-Boats-To-Save-People](problems/0881-Boats-To-Save-People) | Medium | Staff Array Two Pointers Greedy Sorting Timsort Weekly Contest 96 |
