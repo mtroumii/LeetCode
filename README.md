@@ -31,3 +31,4 @@
 | [0893-Groups-of-Special-Equivalent-Strings](problems/0893-Groups-of-Special-Equivalent-Strings) | Medium | Senior Array Hash Table String Sorting Weekly Contest 99 |
 | [0895-Maximum-Frequency-Stack](problems/0895-Maximum-Frequency-Stack) | Hard | Principal |
 | [0899-Orderly-Queue](problems/0899-Orderly-Queue) | Hard | Principal Math String Sorting Lexicographically Minimal String Rotation Weekly Contest 100  |
+| [0900-RLE-Iterator](problems/0900-RLE-Iterator) | Medium | Senior Array Design Counting Iterator Weekly Contest 101 |
