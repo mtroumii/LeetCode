@@ -29,3 +29,4 @@
 | [0881-Boats-To-Save-People](problems/0881-Boats-To-Save-People) | Medium | Staff Array Two Pointers Greedy Sorting Timsort Weekly Contest 96 |
 | [0890-Find-And-Replace-Pattern](problems/0890-Find-And-Replace-Pattern) | Medium | Staff Array Hash Table String Weekly Contest 98 |
 | [0893-Groups-of-Special-Equivalent-Strings](problems/0893-Groups-of-Special-Equivalent-Strings) | Medium | Senior Array Hash Table String Sorting Weekly Contest 99 |
+| [0895-Maximum-Frequency-Stack](problems/0895-Maximum-Frequency-Stack) | Hard | Principal |
