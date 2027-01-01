@@ -27,6 +27,7 @@
 | [0798-Smallest-Rotation-With-Highest-Score](problems/0798-Smallest-Rotation-With-Highest-Score) | Hard | Principal Array Prefix Sum Weekly Contest 75 |
 | [0801-Minimum-Swaps-To-Make-Sequences-Increasing](problems/0801-Minimum-Swaps-To-Make-Sequences-Increasing) | Hard | Senior Staff Array Dynamic Programming Weekly Contest 76 |
 | [0802-Find-Eventuel-Safe-States](problems/0802-Find-Eventuel-Safe-States) | Medium | Principal Depth-First Search Breadth-First Search Graph Theory Topological Sort Kosaraju's Algorithm Tarjan's SCC Algorithm Weekly Contest 76 |
+| [0803-Bricks-Falling-When-Hit](problems/0803-Bricks-Falling-When-Hit) | Hard | Principal Array Union-Find Matrix Weekly Contest 76 |
 | [0877-Stone-Game](problems/0877-Stone-Game) | Medium | Staff Array Math Dynamic Programming Minimax Game Theory Zero-Sum Game Weekly Contest 95 |
 | [0878-Nth-Magical-Number](problems/0878-Nth-Magical-Number) | Hard | Principal Math Binary Search Least Common Multiple Inclusion-Exclusion Principle Weekly Contest 95 |
 | [0881-Boats-To-Save-People](problems/0881-Boats-To-Save-People) | Medium | Staff Array Two Pointers Greedy Sorting Timsort Weekly Contest 96 |
