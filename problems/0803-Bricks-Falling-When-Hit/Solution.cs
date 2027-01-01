@@ -40,7 +40,7 @@ public class Solution
         return count;
     }
 
-   private static  bool IsStableBrick(int[][] grid, (int r, int c) brick, HashSet<(int, int)> visited)
+   private static bool IsStableBrick(int[][] grid, (int r, int c) brick, HashSet<(int, int)> visited)
     {
         var (r, c) = brick;
 
